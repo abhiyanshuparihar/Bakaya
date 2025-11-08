@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "307780311287",
+    "project_id": "hackula",
+    "storage_bucket": "hackula.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307780311287:android:4e9104ef57c955379d5bf2",
+        "android_client_info": {
+          "package_name": "com.example.hackula"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcaWxtdW70xZRyar-wrW0hynXb22juN9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
